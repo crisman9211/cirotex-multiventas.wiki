@@ -2,7 +2,7 @@
 
 ## Modelo conceptual
 
-* [Enunciado Proyecto]
+* [Enunciado Proyecto](https://github.com/crisman9211/cirotex-multiventas/wiki/Enunciado)
 
 -----------
 
