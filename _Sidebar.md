@@ -19,8 +19,7 @@
 
 -----------
 
-## Formatos
+## Progreso proyecto
 
-* [F01 Glosario de conceptos]()
-* [F02 Historias de usuario]()
-* [F03 Historia de usuario detallada]()
+* [Backlog](https://crisman9211.atlassian.net/jira/software/projects/MUL/boards/2/backlog)
+* [Tablero](https://crisman9211.atlassian.net/jira/software/projects/MUL/boards/2)
