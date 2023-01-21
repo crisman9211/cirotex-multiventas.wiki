@@ -9,7 +9,7 @@
 
 ## Historias de usuarios
 
-* [Historias de usuario]()
+* [Historias de usuario](https://github.com/crisman9211/cirotex-multiventas/wiki/Listado-de-historias-de-Usuario)
 
 -----------
 
