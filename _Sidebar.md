@@ -15,7 +15,7 @@
 
 ## Diseño
 
-* [Diseño UML de la solución]()
+* [Domain model UML ]()
 
 -----------
 
