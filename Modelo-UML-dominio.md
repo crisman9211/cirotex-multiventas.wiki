@@ -1,6 +1,6 @@
 # Modelo de negocio
 
-![modelo negocio]()
+![modelo negocio](https://drive.google.com/file/d/1f7ZtFBwdP5LjxSpjdaBFludnRwPd9Z53/view?usp=sharing)
 
 ## Glosario de conceptos
 
