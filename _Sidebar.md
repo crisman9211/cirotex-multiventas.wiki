@@ -15,7 +15,7 @@
 
 ## Diseño
 
-* [Domain model UML ]()
+* [Domain model UML ](https://github.com/crisman9211/cirotex-multiventas/wiki/Modelo-UML-dominio)
 
 -----------
 
